@@ -46,7 +46,6 @@ Values provided through arguments take precedence over those defined in environm
 ```ruby
 ENVIRONMENT='production'
 
-
 TIMEOUT=60
 MAX_RETRIES=3
 BACKOFF_FACTOR=2
@@ -55,8 +54,6 @@ RETRY_STATUSES=408,413
 RETRY_METHODS=GET,PUT,DELETE
 PROXY_ADDRESS='http://localhost:3000'
 PROXY_PORT=8080
-PROXY_USERNAME='username'
-PROXY_PASSWORD='password'
 ```
 
 ## Note
